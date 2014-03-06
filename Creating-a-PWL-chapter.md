@@ -1,7 +1,7 @@
 Here are the things you need in order to start your very own PWL chapter:
 
-* Use this github repo for everything you need. It's the best way to share content and discussions. 
+* Use this github [repo](https://github.com/papers-we-love/papers-we-love) for everything you need. It's the best way to share content and discussions. 
 * Get some corporate sponsorship. Securing space and a budget will help you ensure the chapter's continuity. 
 * Get help. Organizing a group can be exhausting, the more you are the easier it gets (plus you'll never be at a loss for speaker/paper ideas).
-* Ask someone you're really excited about to talk. Michael Bernstein's blog was exactly the kind of thing we thought embodied the *papers we love* ethos, i.e. working/practicing programmers with an interest in keeping one toe in academia.
+* Ask someone you're really excited about to talk. Michael Bernstein's [blog](http://michaelrbernste.in/) was exactly the kind of thing we thought embodied the *papers we love* ethos, i.e. working/practicing programmers with an interest in keeping one toe in academia.
 * Get your meetup.com group started and pull request a link to it in the repo's readme. 
