@@ -1,0 +1,6 @@
+* [The Cathedral and the Bazaar](http://www.catb.org/~esr/writings/cathedral-bazaar/cathedral-bazaar/index.html#catbmain)
+* [Communicating Sequential Processes - book](http://usingcsp.com/cspbook.pdf)
+* [What every programmer should know about memory, Part 1](http://lwn.net/Articles/250967/)
+* [Command Center - Rob Pike's Blog](http://commandcenter.blogspot.com/)
+* [The Art of Unix Programming](http://www.faqs.org/docs/artu/)
+* [Unixca's historical links archive](http://www.unixica.com/html/links.html)
