@@ -12,8 +12,5 @@ The mic on the suggested conference camera is pretty decent as long as it's plac
 
 ## Sharing meetup video
 
-### Vimeo
-Contact Zeeshan Lakhani(zeeshan.lakhani@gmail.com) or Clint Newsom (hcnewsom@gmail.com) to get vimeo access to post your meetup. 
-
 ### Youtube
-Do we have a youtube channel?
+Contact Zeeshan Lakhani(zeeshan.lakhani@gmail.com) or Clint Newsom (hcnewsom@gmail.com) to get youtube access to post your meetup. 
