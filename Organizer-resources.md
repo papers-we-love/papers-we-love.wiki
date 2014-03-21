@@ -2,6 +2,11 @@
 
 We will use this technique to live stream the meetup: http://blogs.perl.org/users/samuel_kaufman/2013/09/howto-youtube-live-streaming-of-a-talk.html
 
+Some suggested practices:
+* Make sure your speaker **wants** to be recorded or understands that it is an obligation of presenting.
+* If possible, ask the speaker to install any Google Hangout software ahead of time - waiting for it to install during a meetup over congested wifi is not fun for anyone
+* It might be worthwhile to make a Google account just for your meetup so the videos can be hosted under your meetup account rather than a personal account.
+
 ## Suggested gear
 
 ### Camera
