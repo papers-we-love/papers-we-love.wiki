@@ -13,3 +13,5 @@ Check out our [Youtube] (http://www.youtube.com/user/PapersWeLove) and [MixCloud
 * [PWLNYC#3](http://www.meetup.com/papers-we-love/events/174731732/) - [David Greenberg](https://github.com/dgrnbrg) on Sparrow: Distributed, Low Latency Scheduling
 
 * [PWLPUN#1] (http://www.meetup.com/Doo-Things/events/179548542/) - [Neeran Karnik](http://twitter.com/neeran) on [Hints for computer system design](http://research.microsoft.com/en-us/um/people/blampson/33-hints/WebPage.html) . [Video on YouTube](https://www.youtube.com/watch?v=epyGMXQtIYo)
+
+* [PWLSF#4] (http://www.meetup.com/papers-we-love-too/events/171291972) - [Joel VanderWerf](http://twitter.com/JoelVanderWerf) on [Calvin: Fast Distributed Transactions for Partitioned Database Systems](http://www.cs.yale.edu/homes/dna/papers/calvin-sigmod12.pdf) [video] (https://plus.google.com/events/cprsf9edesa0ghm3b8c416ppa7o), [slides] (https://speakerdeck.com/paperswelove/pwlsf-number-4-equals-joel-vanderwerf-on-calvin).
