@@ -15,3 +15,7 @@ Check out our [Youtube] (http://www.youtube.com/user/PapersWeLove) and [MixCloud
 * [PWLPUN#1] (http://www.meetup.com/Doo-Things/events/179548542/) - [Neeran Karnik](http://twitter.com/neeran) on [Hints for computer system design](http://research.microsoft.com/en-us/um/people/blampson/33-hints/WebPage.html) . [Video on YouTube](https://www.youtube.com/watch?v=epyGMXQtIYo)
 
 * [PWLSF#4] (http://www.meetup.com/papers-we-love-too/events/171291972) - [Joel VanderWerf](http://twitter.com/JoelVanderWerf) on [Calvin: Fast Distributed Transactions for Partitioned Database Systems](http://www.cs.yale.edu/homes/dna/papers/calvin-sigmod12.pdf), [video] (https://plus.google.com/events/cprsf9edesa0ghm3b8c416ppa7o), [slides] (https://speakerdeck.com/paperswelove/pwlsf-number-4-equals-joel-vanderwerf-on-calvin).
+
+* [PWLSG#1](https://www.facebook.com/events/575951922515525/) - [Melvin Zhang](https://github.com/melvinzhang) on [Efficient Selectivity and Back-up Operators in Monte-Carlo Tree Search](http://hal.inria.fr/docs/00/11/69/92/PDF/CG2006.pdf) , [slides](http://www.slideshare.net/melvinzhang/cg2006)
+
+* [PWLSG#1](https://www.facebook.com/events/575951922515525/) - [Shubham Goyal](https://github.com/shubhamgoyal) on [The Anatomy of a Search Engine] (http://infolab.stanford.edu/~backrub/google.html)
