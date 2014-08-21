@@ -19,3 +19,5 @@ Check out our [Youtube] (http://www.youtube.com/user/PapersWeLove) and [MixCloud
 * [PWLSG#1](https://www.facebook.com/events/575951922515525/) - [Melvin Zhang](https://github.com/melvinzhang) on [Efficient Selectivity and Back-up Operators in Monte-Carlo Tree Search](http://hal.inria.fr/docs/00/11/69/92/PDF/CG2006.pdf) , [slides](http://www.slideshare.net/melvinzhang/cg2006)
 
 * [PWLSG#1](https://www.facebook.com/events/575951922515525/) - [Shubham Goyal](https://github.com/shubhamgoyal) on [The Anatomy of a Search Engine] (http://infolab.stanford.edu/~backrub/google.html)
+
+* [PWLCHI#1](www.meetup.com/Papers-We-Love-Chicago/events/196391192/) - [Sean Cribbs](https://github.com/seancribbs) on [Packrat Parsing: A Practical Linear-Time Algorithm with Backtracking](http://bford.info/pub/lang/thesis.pdf), [slides](https://speakerdeck.com/seancribbs/packrat-parsing-a-practical-linear-time-algorithm-with-backtracking)
