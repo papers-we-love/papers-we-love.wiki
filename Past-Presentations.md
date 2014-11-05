@@ -21,3 +21,7 @@ Check out our [Youtube] (http://www.youtube.com/user/PapersWeLove) and [MixCloud
 * [PWLSG#1](https://www.facebook.com/events/575951922515525/) - [Shubham Goyal](https://github.com/shubhamgoyal) on [The Anatomy of a Search Engine] (http://infolab.stanford.edu/~backrub/google.html)
 
 * [PWLCHI#1](www.meetup.com/Papers-We-Love-Chicago/events/196391192/) - [Sean Cribbs](https://github.com/seancribbs) on [Packrat Parsing: A Practical Linear-Time Algorithm with Backtracking](http://bford.info/pub/lang/thesis.pdf), [slides](https://speakerdeck.com/seancribbs/packrat-parsing-a-practical-linear-time-algorithm-with-backtracking)
+
+* [PWLMTL#1](http://www.meetup.com/Papers-We-Love-Montreal/events/205915052/) - [Julian Squires](https://github.com/tokenrove) on [A Taxonomy of Suffix Array Construction Algorithms](http://www.cas.mcmaster.ca/~bill/best/algorithms/07Taxonomy.pdf)
+
+* [PWLMTL#2](http://www.meetup.com/Papers-We-Love-Montreal/events/209208922/) - [Peter Zion](https://github.com/pzion) on [ScatterAlloc: Massively Parallel Dynamic Memory Allocation for the GPU](http://www.icg.tugraz.at/Members/steinber/scatteralloc-1)
